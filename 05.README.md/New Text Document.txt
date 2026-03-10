@@ -1,0 +1,84 @@
+Experian Data Administrator Portfolio
+
+About This Project
+
+This portfolio simulates a real-world data pipeline monitoring system for a financial services environment. The goal was to track, clean, and monitor data loads from multiple branches, identify failures, and ensure SLA compliance.
+
+It demonstrates both technical skills (SQL, Excel, Pivot Tables) and business awareness, such as identifying failed loads or SLA breaches — exactly the type of work a Data Administrator at Experian would perform.
+
+Dataset
+
+The main dataset is in Data_Load_Logs.xlsx, containing 10 sample branch loads. Key columns include:
+
+Column Name	Description
+load_id	Unique ID for each data load
+branch_id	Branch where the data originated
+data_type	Type of data (Client Data, Loan Data)
+load_start_time	Time the load started
+load_end_time	Time the load ended
+processing_time	Duration of the load
+sla_status	Whether the load met SLA (Within SLA / Breach)
+status	Load status (Success / Failed)
+error_reason	Reason for failed loads (if any)
+loaded_by	Admin who performed the load
+
+What I Did
+
+I created SQL tables and inserted sample data to simulate real branch operations.
+
+Built queries to monitor data loads, track failures, and report SLA breaches.
+
+Used Excel Pivot Tables to analyze:
+
+Loads per Data Type
+
+Load Status (Success vs Failed)
+
+SLA Compliance (Within SLA vs Breach)
+
+Captured screenshots of dashboards to show clear reporting of operational metrics.
+
+Example outcome: Out of 10 loads, 8 were within SLA and 2 were breaches. Pivot Tables make it easy to identify problem areas and track performance.
+
+This project demonstrates attention to detail, problem-solving, and operational data monitoring skills.
+
+Skills Demonstrated
+
+SQL: Table creation, data insertion, queries
+
+Excel: Pivot Tables, dashboards, data cleaning
+
+Data quality management: Handling missing or duplicate data
+
+SLA monitoring & reporting
+
+Project organization: Clear folder structure and documentation
+
+Portfolio Structure
+Experian_Data_Administrator_Portfolio/
+│
+├── Excel/
+│   ├── Data_Load_Logs.xlsx
+│
+├── SQL/
+│   ├── create_table.sql
+│   ├── insert_data.sql
+│   └── queries.sql
+│
+├── Screenshots/
+│   ├── Step1_DataLoadLogs.png
+│   ├── Step7_Loads_by_DataType_Dashboard.png
+│   ├── Step8_Load_Status_Pivot.png
+│   └── Step9_SLA_Compliance_Dashboard.png
+│
+└── README.md
+
+How to Explore
+
+Open Data_Load_Logs.xlsx to view the raw data and Pivot Tables.
+
+2. Run the SQL scripts to recreate the database and queries.
+
+3. Review the screenshots to quickly see dashboards analyzing load counts, load status, and SLA compliance.
+
+This portfolio demonstrates the full workflow of a Data Administrator — from data ingestion and cleaning to monitoring and reporting — in a professional and recruiter-ready way.
